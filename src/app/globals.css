@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  @apply bg-slate-50 font-sans text-sm text-slate-900 antialiased;
+}
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: #14b8a6;
+}
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+:focus-visible {
+  outline: 2px solid #14b8a6;
+  outline-offset: 2px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}
